@@ -30,7 +30,7 @@ public class TestBase {
 
         Configuration.remote = System.getProperty("remoteUrl");
         Configuration.browserSize = System.getProperty("browserSize");
-        Configuration.baseUrl = System.getProperty("baseUrl","https://www.drive2.ru/");
+        Configuration.baseUrl = System.getProperty("baseUrl","https://www.drive2.ru");
         Configuration.browser = System.getProperty("browser", "chrome");
         Configuration.browserVersion = System.getProperty("browserVersion");
         Configuration.headless = Boolean.parseBoolean(System.getProperty("headless"));

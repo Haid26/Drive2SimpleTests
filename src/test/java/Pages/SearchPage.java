@@ -22,7 +22,7 @@ public class SearchPage {
             carGeneration = $("[data-name=generation]"),
             addCarFilterButton = $("[name=add]");
     private final ElementsCollection interestingSearch = $$(".x-form__item"),
-            carFilters = $$("[name=Generation");
+            carFilters = $(".c-search-presets--custom").$$(".y-choice.o-f");
     private String popularSearchQuery;
 
     @Step("Open search page")
@@ -90,8 +90,9 @@ public class SearchPage {
     }
 
     @Step("check that carfilter contains car value {value}")
-    public SearchPage CarFilterCheck(String value) {
-        carFilters.get(0).shouldHave(exactText(value));
+    public SearchPage carFilterCheck(String value) {
+        carFilters.first().shouldHave(exactText(value));
         return this;
     }
+
 }
